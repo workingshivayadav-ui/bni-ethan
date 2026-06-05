@@ -1,0 +1,6 @@
+[build]
+builder = "nix"
+
+[deploy]
+numReplicas = 1
+startCommand = "npm start"

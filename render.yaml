@@ -1,0 +1,35 @@
+{
+  "services": [
+    {
+      "type": "web",
+      "name": "bni-ethan",
+      "env": "node",
+      "plan": "free",
+      "branch": "main",
+      "buildCommand": "npm install && npm run build",
+      "startCommand": "npm start",
+      "envVars": [
+        {
+          "key": "NODE_ENV",
+          "value": "production"
+        },
+        {
+          "key": "MONGODB_URL",
+          "value": "mongodb+srv://shivayadav1238800_db_user:06bkPV8H9kEEK9SC@cluster0.fiek6pt.mongodb.net/nighthawks"
+        },
+        {
+          "key": "CLOUDINARY_CLOUD_NAME",
+          "value": "dvob9szx4"
+        },
+        {
+          "key": "CLOUDINARY_API_KEY",
+          "value": "258932885875696"
+        },
+        {
+          "key": "CLOUDINARY_API_SECRET",
+          "value": "SoMss6eBa0GtDgcJeqFtjajkc0s"
+        }
+      ]
+    }
+  ]
+}

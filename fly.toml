@@ -1,0 +1,23 @@
+app = "bni-ethan"
+primary_region = "ord"
+
+[build]
+  image = "bni-ethan:latest"
+
+[env]
+  MONGODB_URL = "mongodb+srv://shivayadav1238800_db_user:06bkPV8H9kEEK9SC@cluster0.fiek6pt.mongodb.net/nighthawks"
+  CLOUDINARY_CLOUD_NAME = "dvob9szx4"
+  CLOUDINARY_API_KEY = "258932885875696"
+  CLOUDINARY_API_SECRET = "SoMss6eBa0GtDgcJeqFtjajkc0s"
+  NODE_ENV = "production"
+
+[http_service]
+  internal_port = 3000
+  force_https = true
+  auto_stop_machines = true
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
+  processes = ["app"]

@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@source "../src";
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--off-white);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}
+
+:root {
+  --radius: 0.5rem;
+
+  /* BNI brand */
+  --bni-red: #c8131a;
+  --bni-red-dk: #a00f14;
+  --bni-red-lt: #f5e6e7;
+  --bni-navy: #002664;
+  --bni-navy-lt: #e8edf6;
+  --bni-gold: #d4a017;
+  --bni-gold-lt: #fdf3d0;
+  --off-white: #f8f6f3;
+
+  /* shadcn tokens */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.18 0.01 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.01 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.01 260);
+  --primary: oklch(0.5 0.18 25);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.96 0.005 260);
+  --secondary-foreground: oklch(0.2 0.04 265);
+  --muted: oklch(0.96 0.005 260);
+  --muted-foreground: oklch(0.55 0.02 260);
+  --accent: oklch(0.96 0.005 260);
+  --accent-foreground: oklch(0.2 0.04 265);
+  --destructive: oklch(0.55 0.22 27);
+  --destructive-foreground: oklch(0.99 0 0);
+  --border: oklch(0.92 0.01 255);
+  --input: oklch(0.92 0.01 255);
+  --ring: oklch(0.7 0.04 257);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
